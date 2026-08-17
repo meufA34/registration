@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign up</title>
+  <link rel="stylesheet" href="signup.css" />
+</head>
+<body>
+  <main class="login-container">
+    <form class="signup_form" id="signup_form" novalidate>
+      <h1>Create account</h1>
+      <p>Enter your details to get started.</p>
+
+      <label for="name">Full name</label>
+      <input
+        id="name"
+        name="name"
+        type="text"
+        placeholder="Jane Doe"
+        autocomplete="name"
+        required
+      />
+      <p style="color: red; display: none;" id="warning_phrase1">only letters</p>
+
+      <label for="email">Email</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="you@example.com"
+        autocomplete="email"
+        required
+      />
+      <p style="color: red; display: none;" id="warning_phrase2">wrong email</p>
+      <label for="password">Password</label>
+      <input
+        id="password"
+        name="password"
+        type="password"
+        placeholder="••••••••"
+        autocomplete="new-password"
+        required
+      />
+      <p style="color: red; display: none;" id="warning_phrase3">password most be at least 7 letters, at least 1 number</p>
+
+      <label for="confirm-password">Confirm password</label>
+      <input
+        id="confirm-password"
+        name="confirm-password"
+        type="password"
+        placeholder="••••••••"
+        autocomplete="new-password"
+        required
+      />
+      <p style="color: red; display: none;" id="warning_phrase4">password is wrong</p>
+<br>
+      <button id="submit_button">Sign up</button>
+
+      <p class="signup">
+        Already have an account? <a href="/frontEnd/login/login.html">Sign in</a>
+      </p>
+    </form>
+  </main>
+  <script src="/frontEnd/signup/signup.js"></script>
+</body>
+</html>
+
+<!-- TODO: link to login page -->
+
